@@ -4,18 +4,50 @@
   "description": "Track company laptops, equipment, software licences, and office assets — who has what, when it expires, and what it's worth — powered by Commander Tables",
   "category": "tool",
   "framework": "react",
-  "tags": ["react", "typescript", "assets", "inventory", "equipment", "licences", "hardware", "it"],
+  "tags": [
+    "react",
+    "typescript",
+    "assets",
+    "inventory",
+    "equipment",
+    "licences",
+    "hardware",
+    "it"
+  ],
   "is_featured": true,
   "difficulty": "beginner",
   "estimated_time": "2-3 hours",
-  "commander_tools": ["Tables", "Metrics"],
+  "commander_tools": [
+    "Tables",
+    "Metrics"
+  ],
   "app_type": "ex",
   "sections": [
-    { "id": "asset-list", "name": "Asset List", "purpose": "Searchable table with auto-generated asset tags, filters by category and status" },
-    { "id": "assign-track", "name": "Assign & Track", "purpose": "Check-in/check-out workflow with condition notes and assignment history" },
-    { "id": "alerts", "name": "Warranty & Licence Alerts", "purpose": "Expiry alerts at 30/14/7 days, grouped by urgency" },
-    { "id": "reports", "name": "Reports & Depreciation", "purpose": "Asset value by category, straight-line depreciation, maintenance log" },
-    { "id": "dashboard", "name": "Dashboard", "purpose": "Total value, status breakdown, expiring soon, QR code generation" }
+    {
+      "id": "asset-list",
+      "name": "Asset List",
+      "purpose": "Searchable table with auto-generated asset tags, filters by category and status"
+    },
+    {
+      "id": "assign-track",
+      "name": "Assign & Track",
+      "purpose": "Check-in/check-out workflow with condition notes and assignment history"
+    },
+    {
+      "id": "alerts",
+      "name": "Warranty & Licence Alerts",
+      "purpose": "Expiry alerts at 30/14/7 days, grouped by urgency"
+    },
+    {
+      "id": "reports",
+      "name": "Reports & Depreciation",
+      "purpose": "Asset value by category, straight-line depreciation, maintenance log"
+    },
+    {
+      "id": "dashboard",
+      "name": "Dashboard",
+      "purpose": "Total value, status breakdown, expiring soon, QR code generation"
+    }
   ],
   "design": {
     "colorPalette": "Structured — slate (#475569) primary, blue for active, yellow for expiring, red for expired",
@@ -26,5 +58,12 @@
   "starter_prompt": "I want to build an asset register using the WaymakerOS Asset Register blueprint. Use host_blueprint_get with blueprint_id \"asset-register\" to get the full blueprint, then guide me through building it.",
   "seo_title": "Asset Register App Template — Build with AI | WaymakerOS",
   "seo_description": "Build a custom asset register with assignment tracking, warranty alerts, and depreciation. Replaces Snipe-IT — built on your data.",
-  "seo_keywords": ["asset register template", "asset tracking app builder", "equipment inventory tracker"]
+  "seo_keywords": [
+    "asset register template",
+    "asset tracking app builder",
+    "equipment inventory tracker"
+  ],
+  "topics": [
+    "operations"
+  ]
 }
